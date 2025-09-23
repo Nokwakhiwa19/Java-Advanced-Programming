@@ -1,25 +1,68 @@
 package Chapter7.Inheritance;
 
-class Student {
+public class Student {
+
     String stNumber;
-    String firstname;
     String lastname;
+    String firstname;
     String major;
 
-    public Student(String stNum, String firtname, String lastname, String major){
-        this.stNumber = stNum;
-        this.firstname = firtname;
-        this.lastname = lastname;
-        this.major=major;
-
+    public Student() {
+        this.stNumber = "223179460";
+        this.lastname = "Nkadimeng";
+        this.firstname = "Thandeka";
+        this.major = "Cs";
     }
+
+    public Student(String stNumber, String lastname, String firstname, String major) {
+//        this.stNumber = stNumber;
+//        this.lastname = lastname;
+//        this.firstname = firstname;
+//        this.major = major;
 //
 
-    public void displayDetails(){
-        System.out.println("Student Number:" + this.stNumber + " " + "firsftname: " + this.firstname + " " + "lastname: " + this.lastname + "(" + this.stNumber + ")");
+        setFirstname(firstname);
+        setLastname(lastname);
+        setStNumber(stNumber);
+        setFirstname(firstname);
+    }
+
+    public String getStNumber() {
+        return stNumber;
+    }
+
+    public void setStNumber(String stNumber) {
+        this.stNumber = stNumber;
+    }
+
+    public String getLastname() {
+        return lastname;
+    }
+
+    public void setLastname(String lastname) {
+        this.lastname = lastname;
+    }
+
+    public String getFirstname() {
+        return firstname;
+    }
+
+    public void setFirstname(String firstname) {
+        this.firstname = firstname;
+    }
+
+    public String getMajor() {
+        return major;
+    }
+
+    public void setMajor(String major) {
+        this.major = major;
+    }
+
+    public void displayStudent() {
+        System.out.println("Student Number: " + this.stNumber + "Lastname: " + this.lastname + "firstname: " + this.firstname);
         System.out.println("Major: " + this.major);
     }
 
 }
-
 
