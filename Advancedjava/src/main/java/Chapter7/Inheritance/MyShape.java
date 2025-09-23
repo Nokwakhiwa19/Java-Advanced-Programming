@@ -1,6 +1,6 @@
 package Chapter7.Inheritance;
 
-public class MyShape
+public abstract class MyShape
 {
     private int length,width;
 
@@ -37,4 +37,9 @@ public class MyShape
     }
 
 
+    public abstract double calcPerimeter();
+
+    public abstract void display();
+
+    public abstract void draw();
 }
